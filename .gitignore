@@ -1,0 +1,37 @@
+# Dependencies and build outputs
+node_modules/
+target/
+dist/
+*.class
+*.jar
+*.war
+
+# Local runtime data and secrets
+.env
+.env.*
+!.env.example
+backend/storage/
+storage/
+_mysql/
+_tools/
+_pipdl/
+_reference_text/
+_docs_work/
+*.log
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Test and tooling artifacts
+coverage/
+playwright-report/
+test-results/
+# Test evidence for the CourseLens report and README is deliberately committed.
+!docs/test-results/
+!docs/test-results/**
+__pycache__/
+*.pyc
